@@ -7,7 +7,7 @@
 *   **AI-Powered Analysis**: Chat with your data using natural language backed by Google Gemini.
 *   **Conversational Interface**: A modern, responsive chat UI with robust Markdown and math (LaTeX) rendering.
 *   **Automated Reporting**: Generates structured reports with executive summaries, data tables, and statistical insights.
-*   **Multi-Format Export**: PDF , Latex , Markdown , plain Text
+*   **Multi-Format Export**: PDF , Latex , Markdown , Plain Text
 *   **Dataset Integration**: Upload and analyze CSV files directly within the chat context.
 *   **Security**: Firebase Authentication for secure user management.
 
