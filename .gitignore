@@ -84,3 +84,8 @@ Desktop.ini
 # -------------------------------------------------------------------------
 reproduce_export.js
 reproduce_issue.js
+
+
+# frontend generated folders
+frontend/node_modules/
+frontend/.next/
