@@ -50,7 +50,7 @@ group :development, :test do
 end
 
 gem "gemini-ai", "~> 4.3"
-gem "roo", "~> 2.10"
+gem "roo", "~> 3.0"
 gem "csv"
 gem "wicked_pdf"
 gem "wkhtmltopdf-binary"
