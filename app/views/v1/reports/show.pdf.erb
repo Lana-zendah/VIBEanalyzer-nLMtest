@@ -1,0 +1,16 @@
+<div class="report-header" style="text-align: right; color: #666; font-size: 10px;">
+  VIBEanalyzer - Analysis Report
+</div>
+
+<div class="report-title" style="margin-bottom: 30px;">
+  <h1>Project: <%= @report.project.name %></h1>
+  <p>Generated on: <%= @report.created_at.strftime('%Y-%m-%d %H:%M') %></p>
+</div>
+
+<div class="report-content">
+  <%= raw Kramdown::Document.new(@report.content, input: 'GFM', math_engine: nil).to_html %>
+</div>
+
+<div class="report-footer" style="position: fixed; bottom: 0; width: 100%; text-align: center; font-size: 10px; color: #999; border-top: 1px solid #eee; padding-top: 10px;">
+  Produced by VIBEanalyzer Professional. All rights reserved.
+</div>
